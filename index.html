@@ -1,1 +1,113 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jagdamba Jewellers | Muradnagar</title>
+<meta name="description" content="Jagdamba Jewellers, Main Market Muradnagar. Explore jewellery and enquire on WhatsApp.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#100e0a;color:#fff;line-height:1.6}
+header{padding:18px 5%;display:flex;align-items:center;justify-content:space-between;background:#17130d;border-bottom:1px solid #b58b42}
+.brand{color:#e8bd69;font-size:22px;font-weight:bold}
+nav a{color:white;text-decoration:none;margin-left:14px;font-size:13px}
+.hero{text-align:center;padding:75px 18px;background:linear-gradient(135deg,#17120a,#493315,#17120a)}
+.hero h1{font-size:36px;color:#f3d18b}
+.hero p{margin:12px 0 22px;color:#eee}
+.btn{display:inline-block;padding:12px 20px;background:#c99a48;color:#160f07;text-decoration:none;border-radius:6px;font-weight:bold;border:0;cursor:pointer}
+section{padding:48px 6%;text-align:center}
+h2{color:#e8bd69;margin-bottom:20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:15px}
+.card{padding:25px 12px;border:1px solid #76572d;border-radius:10px;background:#1c1811}
+.card span{font-size:34px}
+.card h3{color:#e8bd69;margin:8px}
+.note{font-size:13px;color:#bbb;margin-top:12px}
+form{max-width:480px;margin:auto;text-align:left}
+input,textarea{width:100%;padding:13px;margin:8px 0 15px;background:#211d16;border:1px solid #80653b;border-radius:6px;color:white}
+label{color:#e8bd69}
+footer{padding:25px;text-align:center;background:#080705;color:#bbb;font-size:13px}
+a{color:#e8bd69}
+</style>
+</head>
+<body>
+
+<header>
+<div class="brand">💎 JAGDAMBA JEWELLERS</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#collection">Collection</a>
+<a href="#inquiry">Inquiry</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<div style="font-size:55px">💎</div>
+<h1>JAGDAMBA JEWELLERS</h1>
+<p>Elegance • Trust • Tradition</p>
+<p>Gold & Silver Jewellery Collection</p>
+<a class="btn" href="#inquiry">ENQUIRE NOW</a>
+</div>
+
+<section id="collection">
+<h2>OUR COLLECTION</h2>
+<div class="cards">
+<div class="card"><span>💍</span><h3>Gold Jewellery</h3><p>Elegant Designs</p></div>
+<div class="card"><span>✨</span><h3>Silver Jewellery</h3><p>Beautiful Collection</p></div>
+<div class="card"><span>📿</span><h3>Traditional</h3><p>Timeless Style</p></div>
+</div>
+<p class="note">Our jewellery gallery will be updated with new designs.</p>
+</section>
+
+<section>
+<h2>LIVE GOLD & SILVER RATES</h2>
+<p>Check the latest market rates here.</p>
+<br>
+<a class="btn" href="https://share.google/ecBbpF5yZzo4GVOd9" target="_blank">CHECK LIVE RATES</a>
+</section>
+
+<section id="inquiry">
+<h2>CUSTOMER INQUIRY</h2>
+<form id="inquiryForm">
+<label>Customer Name</label>
+<input id="name" required placeholder="Enter your name">
+<label>Mobile Number</label>
+<input id="mobile" type="tel" required placeholder="Enter mobile number">
+<label>Address</label>
+<textarea id="address" required placeholder="Enter your address"></textarea>
+<label>Jewellery Requirement</label>
+<textarea id="details" placeholder="Gold / Silver / Other enquiry"></textarea>
+<button class="btn" type="submit">SEND INQUIRY ON WHATSAPP</button>
+</form>
+</section>
+
+<section>
+<h2>CONTACT US</h2>
+<p><b>Owner:</b> Shubham Verma</p>
+<p><b>Address:</b> Main Market, Muradnagar</p>
+<p><b>Mobile:</b> 8979847466</p>
+<br>
+<a class="btn" href="tel:8979847466">CALL NOW</a>
+<a class="btn" href="https://wa.me/918979847466">WHATSAPP</a>
+</section>
+
+<footer>
+<p>© 2026 JAGDAMBA JEWELLERS</p>
+<p>Main Market, Muradnagar | All Rights Reserved</p>
+</footer>
+
+<script>
+document.getElementById("inquiryForm").addEventListener("submit",function(e){
+e.preventDefault();
+const name=document.getElementById("name").value;
+const mobile=document.getElementById("mobile").value;
+const address=document.getElementById("address").value;
+const details=document.getElementById("details").value;
+const message="JAGDAMBA JEWELLERS - NEW INQUIRY\n\nName: "+name+"\nMobile: "+mobile+"\nAddress: "+address+"\nRequirement: "+details;
+window.open("https://wa.me/918979847466?text="+encodeURIComponent(message),"_blank");
+});
+</script>
+
+</body>
+</html>
